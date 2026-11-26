@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+conda-env/
+ENV/
+
+# Model checkpoints and weights
+*.pth
+*.pt
+*.pkl
+*.ckpt
+*.safetensors
+*.onnx
+*.engine
+
+# Dataset images and archives
+dataset/*
+!dataset/README.md
+*.zip
+*.7z
+*.rar
+
+# Generated predictions and temporary outputs
+predictions/
+outputs/
+temp/
+tmp/
+*.tmp
+
+# Logs
+*.log
+logs/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Interface - add later
+interface/*
+!interface/README.md
